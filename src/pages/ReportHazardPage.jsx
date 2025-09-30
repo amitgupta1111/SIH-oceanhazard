@@ -32,6 +32,13 @@ const ReportHazardPage = () => {
       setMessage({ text, type });
       setTimeout(() => setMessage(null), 5000); // Auto-dismiss after 5 seconds
   };
+
+      // Add the report to the context
+      addReport(reportData)
+    
+      alert('Hazard report submitted successfully!')
+      navigate('/reports')
+      
   
   // Get current location
   useEffect(() => {

@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import logo from '../photos/shellLogo.jpg'
 
 const Navbar = ({ showNav = true }) => {
   return (
@@ -9,7 +10,7 @@ const Navbar = ({ showNav = true }) => {
             <Link to="/" className="flex items-center group">
               <div className="w-10 h-10 rounded-xl flex items-center justify-center mr-3 overflow-hidden bg-ocean-gradient shadow-lg group-hover:shadow-xl transition-all duration-300">
                 <img
-                  src="src/photos/shellLogo.jpg"
+                  src={logo}
                   alt="BluShell Logo"
                   className="w-full h-full object-cover"
                 />
